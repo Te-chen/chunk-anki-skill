@@ -1,0 +1,19 @@
+# 工作目錄與本機設定
+.commandcode/
+.DS_Store
+Thumbs.db
+
+# 下載副本（正本為 SKILL.md）
+SKILL (*).md
+
+# 書籍、詞表等第三方素材不進倉庫
+*.epub
+*.pdf
+*.mobi
+COCA*.xlsx
+
+# 產出物
+*.apkg
+*.zip
+media/
+sentences_*.json
